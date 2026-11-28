@@ -361,8 +361,7 @@ The SQL scripts required for database schema and table setup are available in th
 
 Potential future enhancements include:
 
-- MLflow experiment tracking.
-- Docker-based deployment.
+
 - Automated dataset and model provisioning.
 - Real-time fraud monitoring.
 - Model drift detection.
@@ -374,9 +373,3 @@ Potential future enhancements include:
 ## Author
 
 **RiskPulse-ML**
-
-GitHub: https://github.com/dhokhan-kamal7
-
----
-
-*RiskPulse — Making financial fraud detection smarter, more transparent, and more accessible.*
