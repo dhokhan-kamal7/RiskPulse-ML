@@ -193,29 +193,7 @@ Install the Python dependencies:
 pip install -r requirements.txt
 ```
 
-### Step 3: Configure PostgreSQL
 
-Create a PostgreSQL database named:
-
-```text
-riskpulse
-```
-
-Copy `.env.example` to `.env` and configure the database credentials:
-
-```env
-DB_HOST=localhost
-DB_PORT=5432
-DB_NAME=riskpulse
-DB_USER=postgres
-DB_PASSWORD=your_password
-
-CATBOOST_MODEL_URL=
-```
-
-Replace the example password with your own PostgreSQL password.
-
-Do not commit your `.env` file to GitHub.
 
 ### Step 4: Prepare the trained model
 
