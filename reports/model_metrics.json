@@ -1,0 +1,40 @@
+{
+    "source": "Original training notebook evaluation",
+    "models": [
+        {
+            "name": "Logistic Regression",
+            "accuracy": 99.37,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+        },
+        {
+            "name": "Random Forest",
+            "accuracy": 99.85,
+            "precision": 97.46,
+            "recall": 76.75,
+            "f1": 85.87
+        },
+        {
+            "name": "XGBoost",
+            "accuracy": 99.87,
+            "precision": 93.55,
+            "recall": 84.01,
+            "f1": 88.52
+        },
+        {
+            "name": "LightGBM",
+            "accuracy": 99.75,
+            "precision": 79.79,
+            "recall": 76.28,
+            "f1": 78.0
+        },
+        {
+            "name": "CatBoost",
+            "accuracy": 99.98,
+            "precision": 98.72,
+            "recall": 97.73,
+            "f1": 98.23
+        }
+    ]
+}
