@@ -195,7 +195,7 @@ pip install -r requirements.txt
 
 
 
-### Step 4: Prepare the trained model
+### Step 3: Prepare the trained model
 
 The trained CatBoost model is not included in the Git repository because of its large file size.
 
@@ -215,7 +215,7 @@ The required encoder file is included in the repository:
 models/encoders.joblib
 ```
 
-### Step 5: Prepare the dataset
+### Step 4: Prepare the dataset
 
 Download the Kaggle dataset and place the training CSV at:
 
@@ -225,7 +225,7 @@ data/raw/fraudTrain.csv
 
 The dataset is kept locally and excluded from GitHub.
 
-### Step 6: Start the FastAPI backend
+### Step 5: Start the FastAPI backend
 
 From the project root, activate the virtual environment and run:
 
@@ -245,7 +245,7 @@ Interactive API documentation:
 http://127.0.0.1:8000/docs
 ```
 
-### Step 7: Start the React frontend
+### Step 6: Start the React frontend
 
 Open a second terminal:
 
